@@ -1,4 +1,4 @@
-# Python Practice & pytest Suite (Project 16)
+# Python Practice & pytest Suite 
 
 Automated unit, CLI, and OOP tests with coverage reporting for a command-line calculator (`calculator.py`) and mini bank-account system (`bank.py`).
 
